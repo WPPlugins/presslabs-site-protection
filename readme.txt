@@ -1,10 +1,9 @@
 === Site Protection ===
-Contributors: Presslabs
+Contributors: PressLabs
 Donate link: http://www.presslabs.com/
-Tags: template, site protection, presslabs, login, 403, protect, site-protection, avoid indexing, search, google, engine
+Tags: template, site protection, presslabs, login, avoid indexing
 Requires at least: 4.7
-Tested up to: 6.6
-Stable tag: 1.1
+Tested up to: 6.8
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -33,6 +32,9 @@ Activate/Deactivate `Site Protection` plugin from the list.
 If you don't want to allow access to the site without being logged-in.
 
 == Changelog ==
+
+= 1.2 =
+* Tested up to WP 6.8.
 
 = 1.1 =
 * Format the code.
